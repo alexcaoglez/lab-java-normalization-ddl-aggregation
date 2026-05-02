@@ -1,0 +1,2 @@
+-- Exercise 3: Queries
+-- [Por favor proporciona el contenido SQL real]
